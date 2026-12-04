@@ -62,13 +62,6 @@ An IoT hazard monitoring and evacuation system combining **ESP32 sensors**, **MQ
 
 ---
 
-### 🛍️ RitzClothing B2B E-Commerce Platform
-A B2B wholesale ordering platform built with **PostgreSQL**, **Express.js**, **React**, **Node.js**, and **WebSockets** for real-time supplier-buyer negotiation.
-
-🔗 Repo: [ritzclothingb2b](https://github.com/SamudraDSilva/ritzclothingb2b)
-
----
-
 ### 🎮 Undefined Game — *Coin Ceylon (Pvt) Ltd*
 Contributing to a culturally inspired 2D game integrating Sri Lankan folklore elements, built with **Godot Engine** and **GDScript** under Coin Ceylon Labs.
 
